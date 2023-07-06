@@ -2,7 +2,8 @@
 
 ### Login Page
 
-![Login](https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png)
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="400" height="300">
+
 
 
 <h3>Home Page</h3>

@@ -3,6 +3,10 @@
 ## Cardio Tracker - Track the conditions of your HEART & be healthy!
 
 # Developers
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/wasif.jpg" alt="Wasif Zahin" width="600" height="400">
+<div>
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/wasif.jpg" alt="Wasif Zahin" width="500" height="300">
+<h3>Name:Wasif Zahin</h3>
+<h3>Roll:1907112<h3>
+<div>
 
 

@@ -1,3 +1,3 @@
 # UML Diagram
 
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/UMLDiagram.png" alt="Login" width="1000" height="600" >
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/UMLDiagram.png" alt="Login" width="1000" height="800" >

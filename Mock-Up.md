@@ -23,4 +23,4 @@
 <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/Mockup/AboutUs.jpg" alt="Login" width="1100" height="600" >
 
 <h3>Privacy Policy</h3>
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/Mockup/Privacy.jpg" alt="Login" width="1100" height="600" >
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/Mockup/privacy.jpg" alt="Login" width="1100" height="600" >

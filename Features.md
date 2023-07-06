@@ -14,7 +14,7 @@
  <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/MyRecords.png" alt="Home" width="350" height="450">
 
 <h3>Update/Delete Records Page</h3>
- <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/UpdateDelete.png" alt="Home" width="350" height="450" >
+ <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/updateDelete.png" alt="Home" width="350" height="450" >
 
 
 

@@ -2,19 +2,19 @@
 
 ### Login Page
 
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="350" height="450" align="left">
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="350" height="450" >
 
 <h3>Home Page</h3>
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Home.png" alt="Login" width="350" height="450" align="left">
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Home.png" alt="Login" width="350" height="450" >
 
 <h3>Add Record Page</h3>
- <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Add.png" alt="Home" width="350" height="450" align="left">
+ <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Add.png" alt="Home" width="350" height="450" >
 
 <h3>View My Records Page</h3>
- <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/MyRecords.png" alt="Home" width="350" height="450" align="left">
+ <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/MyRecords.png" alt="Home" width="350" height="450">
 
 <h3>Update/Delete Records Page</h3>
- <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/UpdateDelete.png" alt="Home" width="350" height="450" align="left">
+ <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/UpdateDelete.png" alt="Home" width="350" height="450" >
 
 
 

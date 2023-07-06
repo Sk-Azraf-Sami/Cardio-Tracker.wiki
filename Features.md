@@ -2,7 +2,7 @@
 
 ### Login Page
 
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="400" height="500">
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="350" height="450">
 
 
 

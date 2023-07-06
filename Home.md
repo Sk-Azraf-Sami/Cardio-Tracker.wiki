@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/sami.png" alt="Sami" width="250" height="300">
+      <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/sami.png" alt="Sami" width="200" height="300">
     </td>
     <td>
       <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/wasif.jpg" alt="Wasif" width="250" height="300">

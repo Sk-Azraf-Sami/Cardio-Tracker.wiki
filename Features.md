@@ -1,11 +1,12 @@
 # Exciting Features !
 
-### Signup Page
+### Login Page
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="350" height="450"
 
+<h3>Signup Page</h3>
 <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/signup.png" alt="Login" width="350" height="450" >
 
-<h3>Login Page</h3>
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Login.png" alt="Login" width="350" height="450" >
+
 
 <h3>Home Page</h3>
 <img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/StoryBoardSequence/Home.png" alt="Login" width="350" height="450" >

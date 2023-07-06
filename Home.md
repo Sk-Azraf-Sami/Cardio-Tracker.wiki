@@ -4,7 +4,7 @@
 
 # Developers
 <div>
-<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/wasif.jpg" alt="Wasif Zahin" width="200" height="300">
+<img src="https://github.com/Sk-Azraf-Sami/Cardio-Tracker/blob/main/External_Image/wasif.jpg" alt="Wasif Zahin" width="250" height="300">
 <h3>Name:Wasif Zahin</h3>
 <h3>Roll:1907112<h3>
 <div>
